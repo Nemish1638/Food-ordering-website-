@@ -86,4 +86,4 @@ Bootstrap and icons load from a CDN, so an internet connection is needed for ful
 
 ## Credits
 
-Built by **Nemish Variya** as the final project of the Skill Based Training Program (Full Stack Web Development with AI/ML) at CDIAC, Surat, under Mr. Himanshu Rakholiya. Institute mentor: Ms. Bhakti K. Patel, Tapi Diploma Engineering College.
+Built by **Nemish Variya** as the final project of the Skill Based Training Program (Full Stack Web Development with AI/ML) at CDIAC, Surat.
