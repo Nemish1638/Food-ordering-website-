@@ -5,7 +5,7 @@
 
 # Foodie Delight v1.0.0
 
-**Release date:** 14 December 2026
+
 
 First stable release of **Foodie Delight**, an online food ordering website built with HTML5, CSS3, JavaScript and Bootstrap 5. It covers the full journey from browsing the menu to a delivered order, with customer accounts and a restaurant admin panel. It runs entirely in the browser with no backend.
 
